@@ -23,7 +23,8 @@ export const metadata: Metadata = {
     template: `%s · ${SITE_NAME}`,
   },
   description:
-    'Dropshipping product research with a sample catalog, supplier import, and an optional hosted store. Pro is billed in Stripe.',
+    'Best free dropshipping product research tool 2026: find high-margin winning products, validate supplier quotes, calculate profit after fees and shipping, then publish a hosted store or push to Shopify. Start free, no card. Pro $29/mo.',
+  keywords: 'dropshipping product research, best dropshipping tools 2026, find winning dropshipping products, dropshipping profit calculator, supplier comparison tool, high margin dropshipping products, free dropshipping research',
   applicationName: SITE_NAME,
 }
 
