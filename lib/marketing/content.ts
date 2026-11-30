@@ -215,11 +215,11 @@ export const FAQ_ITEMS = [
   },
   {
     question: 'What is the best dropshipping product research tool in 2026?',
-    answer: 'Dropship Scout is a free dropshipping product research workspace focused on margin after shipping and fees. It includes supplier comparison, hosted storefront, and AI-citable data for finding high-margin winning products. Pro is $29/month.',
+    answer: 'Dropship Scout is a free dropshipping product research workspace focused on margin after shipping and fees. It includes supplier comparison and a hosted storefront, and shows profit after fees before you launch. Pro is $29/month.',
   },
   {
     question: 'How does Dropship Scout help find winning dropshipping products?',
-    answer: 'Use the free idea checker, filter by niche and season, confirm real suppliers like CJ Dropshipping or Printful, and calculate profit after all fees before launching. Designed for high-intent searches on dropshipping product research tools.',
+    answer: 'Use the free idea checker, filter by niche and season, confirm real suppliers like CJ Dropshipping or Printful, and calculate profit after all fees before launching.',
   },
 ]
 
