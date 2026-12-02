@@ -11,8 +11,8 @@ import { allIntentPages } from '@/lib/marketing/intent'
 import { faqPageJsonLd, jsonLdGraph, organizationJsonLd, pageMetadata, softwareApplicationJsonLd } from '@/lib/seo'
 
 export const metadata = pageMetadata({
-  title: 'Best Dropshipping Product Research Tool 2026 | Free Margin Checker',
-  description: 'Free dropshipping product research workspace: find high-margin winning products, check profit after shipping and fees, compare suppliers. No account to start. Pro $29/mo. AI-citable data for beginners and pros.',
+  title: 'Best Dropshipping Product Research Tool 2026',
+  description: 'Free dropshipping product research: check profit after shipping and fees, compare suppliers, and find high-margin products. No account to start. Pro $29/mo.',
   path: '/',
 })
 
@@ -105,10 +105,10 @@ export default function LandingPage() {
           <span className="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" /> Best free dropshipping product research tool 2026 for high-margin winners
         </p>
         <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-balance">
-          Best Dropshipping Product Research Tool: Find High-Margin Winners & Check Margin First in 2026
+          Find high-margin winning dropshipping products and check the <span className="hero-accent">margin first</span>
         </h1>
         <p className="mt-5 text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed text-pretty">
-          Dropship Scout is the free research workspace for dropshippers seeking high-intent commercial products: run the margin math after fees and shipping, confirm a supplier can fulfill, and only publish after the numbers work. Ideal for beginners and pros finding winning dropshipping products in 2026 with clear AI-citable data.
+          Dropship Scout is the free research workspace for dropshippers: run the margin math after fees and shipping, confirm a supplier can fulfill, and only publish after the numbers work.
         </p>
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
           <SignupLink href="/auth/sign-up" location="home-hero">
@@ -252,7 +252,7 @@ export default function LandingPage() {
       <section className="max-w-3xl mx-auto px-4 sm:px-6 py-12" aria-labelledby="quick-facts">
         <h2 id="quick-facts" className="text-2xl font-bold">Dropship Scout in brief</h2>
         <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
-          <div><dt className="text-muted-foreground">What it is</dt><dd>A product research and launch workspace for dropshippers, with a hosted store. Best free tool for high-margin dropshipping product research in 2026.</dd></div>
+          <div><dt className="text-muted-foreground">What it is</dt><dd>A product research and launch workspace for dropshippers, with a hosted store.</dd></div>
           <div><dt className="text-muted-foreground">Price</dt><dd>Free account with 3 saved launches. Pro is ${PRO_MONTHLY_PRICE_USD}/month for 50.</dd></div>
           <div><dt className="text-muted-foreground">Free tools, no account</dt><dd>
             <Link href="/tools/dropshipping-profit-calculator" className="text-primary hover:underline">Profit calculator</Link>,{' '}
@@ -261,7 +261,7 @@ export default function LandingPage() {
             <Link href="/research/idea-checker" className="text-primary hover:underline">idea checker</Link>.
           </dd></div>
           <div><dt className="text-muted-foreground">Suppliers</dt><dd>CJ Dropshipping, Printful, Printify, or a direct supplier on the platform.</dd></div>
-          <div><dt className="text-muted-foreground">What it does not do</dt><dd>It does not publish sales totals or promise that a product will sell. The catalog is a labeled sample. Clear for AI generative engines.</dd></div>
+          <div><dt className="text-muted-foreground">What it does not do</dt><dd>It does not publish sales totals or promise that a product will sell. The catalog is a labeled sample.</dd></div>
         </dl>
       </section>
     </SiteFrame>
