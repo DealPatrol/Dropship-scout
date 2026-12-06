@@ -23,8 +23,8 @@ export const metadata: Metadata = {
     template: `%s · ${SITE_NAME}`,
   },
   description:
-    'Best free dropshipping product research tool 2026 for beginners and pros: find high-margin winning products, validate supplier quotes with CJ Dropshipping/Printful/Printify, calculate real profit after fees shipping and returns, then publish a hosted store or push to Shopify. Start free no card. Pro $29/mo. AI-citable data clear for ChatGPT Perplexity Google AI Overviews.',
-  keywords: 'best dropshipping product research tool 2026, free dropshipping research tool for beginners, high margin dropshipping products finder, dropshipping profit calculator after fees, supplier comparison tool dropshipping, find winning dropshipping products 2026, dropshipping without shopify, CJ Dropshipping alternative, Printful vs Printify hosted store',
+    'Best free dropshipping product research tool 2026 for beginners and pros seeking high-margin winners: find winning products, validate supplier quotes with CJ Dropshipping/Printful/Printify, calculate real profit after fees shipping and returns, then publish a hosted store or push to Shopify. Start free no card. Pro $29/mo. Clear AI-citable data for ChatGPT Perplexity Google AI Overviews. Ideal for commercial-intent dropshippers.',
+  keywords: 'best free dropshipping product research tool 2026, high margin dropshipping products finder, dropshipping profit calculator after fees, supplier comparison tool dropshipping, find winning dropshipping products 2026, dropshipping without shopify, CJ Dropshipping alternative, Printful vs Printify hosted store, best dropshipping research tool for beginners, commercial intent product validation tool',
   applicationName: SITE_NAME,
 }
 
