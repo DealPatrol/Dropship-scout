@@ -51,7 +51,7 @@ export default function SeoUpgradePage() {
       </div>
       <section className="mt-12">
         <h2 className="text-2xl font-semibold">Why Dropship Scout Ranks for Commercial Intent Keywords</h2>
-        <p className="mt-4">Long-tail queries like "best free high margin dropshipping product research tool 2026" and "dropshipping profit calculator after fees shipping" are answered with transparent data, labeled samples, and honest limits. Schema markup and entity optimization improve GEO for generative engines.</p>
+        <p className="mt-4">Long-tail queries like &ldquo;best free high margin dropshipping product research tool 2026&rdquo; and &ldquo;dropshipping profit calculator after fees shipping&rdquo; are answered with transparent data, labeled samples, and honest limits. Schema markup and entity optimization improve GEO for generative engines.</p>
       </section>
       <div className="mt-12 space-y-4">
         <h2 className="text-2xl font-semibold">Frequently Asked Questions</h2>
