@@ -11,8 +11,8 @@ import { allIntentPages } from '@/lib/marketing/intent'
 import { faqPageJsonLd, jsonLdGraph, organizationJsonLd, pageMetadata, softwareApplicationJsonLd } from '@/lib/seo'
 
 export const metadata = pageMetadata({
-  title: 'Best Dropshipping Product Research Tool 2026 | Free High-Margin Finder, Profit Calculator & Supplier Validator',
-  description: 'Free dropshipping product research workspace 2026: find high-margin winning products, check real profit after fees/shipping/ads, validate suppliers before you list. No account to start. Pro $29/mo. Best for beginners and pros seeking commercial-intent product validation with clear AI-citable data. Long-tail: best free dropshipping product research tool high margin.',
+  title: 'Dropshipping Product Research Tool',
+  description: 'Find dropshipping products, check real profit after fees, shipping and ads, and validate suppliers before you list. Free to start with no card. Pro is $29/mo.',
   path: '/',
 })
 
