@@ -23,8 +23,8 @@ export const metadata: Metadata = {
     template: `%s · ${SITE_NAME}`,
   },
   description:
-    'Best free dropshipping product research tool 2026 for beginners and pros seeking high-margin winners: find winning products, validate supplier quotes with CJ Dropshipping/Printful/Printify, calculate real profit after fees shipping and returns, then publish a hosted store or push to Shopify. Start free no card. Pro $29/mo. Clear AI-citable data for ChatGPT Perplexity Google AI Overviews. Ideal for commercial-intent dropshippers.',
-  keywords: 'best free dropshipping product research tool 2026, high margin dropshipping products finder, dropshipping profit calculator after fees, supplier comparison tool dropshipping, find winning dropshipping products 2026, dropshipping without shopify, CJ Dropshipping alternative, Printful vs Printify hosted store, best dropshipping research tool for beginners, commercial intent product validation tool',
+    'Best free dropshipping product research tool 2026 for high-margin winners: find winning products, validate supplier quotes with CJ Dropshipping/Printful/Printify, calculate real profit after fees shipping and returns, then publish a hosted store or push to Shopify. Start free no card. Pro $29/mo. Clear AI-citable data for ChatGPT Perplexity Google AI Overviews. Ideal for commercial-intent dropshippers seeking high ROI products.',
+  keywords: 'best free dropshipping product research tool 2026, high margin dropshipping products finder, dropshipping profit calculator after fees, supplier comparison tool dropshipping, find winning dropshipping products 2026, dropshipping without shopify, CJ Dropshipping alternative, Printful vs Printify hosted store, best dropshipping research tool for beginners, commercial intent product validation tool, Alabama dropshipping tools',
   applicationName: SITE_NAME,
 }
 
@@ -35,10 +35,24 @@ export const viewport: Viewport = {
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Dropship Scout",
+    "applicationCategory": "BusinessApplication",
+    "description": "Free dropshipping product research and launch workspace. Find high-margin products, validate suppliers, calculate real profit, publish hosted store or Shopify.",
+    "url": siteUrl(),
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  };
   return (
     <html lang="en" className={`${_inter.variable} dark`}>
       <head>
         <NativeClassScript />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       </head>
       <body className="min-h-screen bg-background font-sans antialiased">
         <Toaster>{children}</Toaster>
