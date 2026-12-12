@@ -9,6 +9,7 @@ const PAGE_UPDATED: Record<string, string> = {
   '/': '2026-11-26',
   '/tools/black-friday-discount-calculator': '2026-11-26',
   '/tools/weekend-cash-desk': '2026-11-26',
+  '/tools/brand-wholesale-finder': '2026-12-11',
   '/tools/dropshipping-profit-calculator': '2026-11-26',
   '/guides/autods-vs-dropship-scout': '2026-11-24',
   '/guides/zik-analytics-vs-dropship-scout': '2026-11-24',
