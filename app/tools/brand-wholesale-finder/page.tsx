@@ -55,7 +55,7 @@ export default function BrandWholesalePage() {
         <SignupCta
           location="brand-wholesale-finder"
           heading="Turn an approved brand into a launch"
-          body="A free account keeps 3 launch workspaces with supplier notes, the same margin math, and a campaign draft."
+          body="A free account keeps 3 launch workspaces with supplier notes, Dropship Scout's own margin check (card and platform fees, shipping, refunds, ads), and a campaign draft."
         />
       </article>
     </SiteFrame>

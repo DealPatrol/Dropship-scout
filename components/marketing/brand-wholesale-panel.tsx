@@ -33,7 +33,7 @@ function save(next: Record<string, Status>) {
 }
 
 const num = (v: string) => {
-  const n = Number(v.replace(/[$,\s]/g, ''))
+  const n = Number(v.replace(/[$,%\s]/g, ''))
   return Number.isFinite(n) ? n : 0
 }
 const usd = (n: number) => n.toLocaleString('en-US', { style: 'currency', currency: 'USD' })
