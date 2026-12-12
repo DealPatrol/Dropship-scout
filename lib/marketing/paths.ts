@@ -18,6 +18,7 @@ export function marketingPaths(now = new Date()): MarketingPath[] {
     { path: '/research/idea-checker', priority: 0.85, changeFrequency: 'weekly' },
     { path: '/tools/dropshipping-profit-calculator', priority: 0.85, changeFrequency: 'weekly' },
     { path: '/tools/dropshipping-supplier-comparison', priority: 0.85, changeFrequency: 'weekly' },
+    { path: '/tools/brand-wholesale-finder', priority: 0.85, changeFrequency: 'weekly' },
     { path: '/tools/black-friday-discount-calculator', priority: 0.85, changeFrequency: 'weekly' },
     { path: '/tools/weekend-cash-desk', priority: 0.9, changeFrequency: 'weekly' },
     { path: '/launch-preview', priority: 0.8, changeFrequency: 'weekly' },
