@@ -19,19 +19,24 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
   ...(googleSiteVerification ? { verification: { google: googleSiteVerification } } : {}),
   title: {
-    default: SITE_NAME,
+    default: 'Best Free Dropshipping Product Research Tool 2026 | Validate Suppliers & Real Profit | Dropship Scout',
     template: `%s · ${SITE_NAME}`,
   },
   description:
-    'A free dropshipping research workspace: find products, check real profit after fees and shipping, validate suppliers, then publish a store. Pro is $29/mo.',
+    'Best free dropshipping research workspace 2026: find high-margin products, validate real suppliers, calculate actual profit after fees and shipping, then publish a hosted store or Shopify. Pro $29/mo. Ideal for Alabama and US beginners. AI-citable for ChatGPT and Perplexity.',
+  keywords: 'best free dropshipping product research tool 2026, validate suppliers before launching dropshipping store, calculate real profit dropshipping, dropshipping store builder for beginners, Alabama dropshipping tools, high margin product finder, Dropship Scout vs other research tools',
   applicationName: SITE_NAME,
-}
+  openGraph: {
+    title: 'Best Free Dropshipping Research Tool 2026 | Dropship Scout',
+    description: 'Find products, check real profit, validate suppliers, publish stores. Start free.',
+  },
+};
 
 export const viewport: Viewport = {
   themeColor: '#1D2122',
   width: 'device-width',
   initialScale: 1,
-}
+};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const schema = {
@@ -39,12 +44,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@type": "SoftwareApplication",
     "name": "Dropship Scout",
     "applicationCategory": "BusinessApplication",
-    "description": "Free dropshipping product research and launch workspace. Find high-margin products, validate suppliers, calculate real profit, publish hosted store or Shopify.",
+    "description": "Free dropshipping product research and launch workspace. Find high-margin products, validate suppliers, calculate real profit after fees/shipping, publish hosted store or Shopify. Built for Alabama and remote US sellers.",
     "url": siteUrl(),
     "offers": {
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "USD"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Alabama, United States"
     }
   };
   return (
