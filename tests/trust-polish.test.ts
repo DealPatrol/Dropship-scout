@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { PRO_MONTHLY_PRICE_LABEL, PRO_MONTHLY_PRICE_USD } from '@/lib/billing'
 import { PRICING_FAQ } from '@/lib/marketing/content'
 import { marketingPaths } from '@/lib/marketing/paths'
-import { documentTitle, proOfferJsonLd, softwareApplicationJsonLd } from '@/lib/seo'
+import { TITLE_SUFFIX, documentTitle, proOfferJsonLd, softwareApplicationJsonLd } from '@/lib/seo'
 import { SUPPORT_EMAIL } from '@/lib/site'
 
 const read = (path: string) => readFileSync(path, 'utf8')
@@ -45,10 +45,10 @@ describe('company pages', () => {
 describe('homepage and Pro checkout', () => {
   it('uses a branded research title and links the public launch workspace', () => {
     const home = read('app/page.tsx')
-    const title = 'Best Dropshipping Product Research Tool 2026'
+    const title = 'Dropshipping Product Research Tool'
     expect(home).toContain(`title: '${title}'`)
-    // Main's SEO title is too long for the site suffix; documentTitle uses the title alone.
-    expect(documentTitle(title)).toBe(title)
+    // Title plus the site suffix fits in 60 characters, so documentTitle appends the suffix.
+    expect(documentTitle(title)).toBe(`${title}${TITLE_SUFFIX}`)
     expect(documentTitle(title).length).toBeLessThanOrEqual(60)
     expect(documentTitle('Dropshipping launch workspace').length).toBeLessThanOrEqual(60)
     expect(home).toContain('href="/launch-preview"')
