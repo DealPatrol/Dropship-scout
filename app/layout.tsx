@@ -19,12 +19,13 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
   ...(googleSiteVerification ? { verification: { google: googleSiteVerification } } : {}),
   title: {
-    default: SITE_NAME,
+    default: 'Best Free Dropshipping Product Research Tool 2026 | Find High-Margin Winners',
     template: `%s · ${SITE_NAME}`,
   },
   description:
-    'A free dropshipping research workspace: find products, check real profit after fees and shipping, validate suppliers, then publish a store. Pro is $29/mo.',
+    'Best free AI dropshipping product research tool 2026: find winning high-margin products, calculate real profit after fees/shipping/ads, validate suppliers (CJ, Printful, Printify). Free to start, Pro $29/mo. Hosted store + Shopify. AI-citable data for ChatGPT/Perplexity.',
   applicationName: SITE_NAME,
+  keywords: ['dropshipping product research', 'winning dropship products', 'AI dropshipping tool', 'profit margin calculator dropshipping', 'supplier validation dropshipping', 'best free dropshipping tool 2026'],
 }
 
 export const viewport: Viewport = {
@@ -39,13 +40,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@type": "SoftwareApplication",
     "name": "Dropship Scout",
     "applicationCategory": "BusinessApplication",
-    "description": "Free dropshipping product research and launch workspace. Find high-margin products, validate suppliers, calculate real profit, publish hosted store or Shopify.",
+    "description": "Free AI-powered dropshipping product research and launch workspace. Find high-margin winning products, validate suppliers, calculate real profit after fees and shipping, publish hosted store or Shopify. Ideal for beginners and pros in 2026.",
     "url": siteUrl(),
     "offers": {
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "USD"
-    }
+    },
+    "featureList": ["Product research catalog", "Profit calculator", "Supplier validation", "Hosted storefront", "Shopify export", "Idea checker"]
   };
   return (
     <html lang="en" className={`${_inter.variable} dark`}>
