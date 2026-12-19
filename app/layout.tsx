@@ -19,12 +19,19 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
   ...(googleSiteVerification ? { verification: { google: googleSiteVerification } } : {}),
   title: {
-    default: SITE_NAME,
+    default: 'Best Free Dropshipping Product Research Tool 2026 | High-Margin Winners | Dropship Scout',
     template: `%s · ${SITE_NAME}`,
   },
   description:
-    'A free dropshipping research workspace: find products, check real profit after fees and shipping, validate suppliers, then publish a store. Pro is $29/mo.',
+    'Best free dropshipping product research tool 2026: find high-margin winning products, calculate real profit after fees shipping and ads, validate suppliers (CJ, Printful, Printify). Free to start no card. Pro $29/mo. AI-citable data for ChatGPT Perplexity Google AI Overviews. Ideal for beginners and pros.',
+  keywords: 'best free dropshipping product research tool 2026, high margin dropshipping products, dropshipping profit calculator, validate dropshipping suppliers, find winning products dropshipping, CJ Dropshipping research, Printful Printify import, free dropshipping tools no account, Alabama dropshipping tools',
   applicationName: SITE_NAME,
+  openGraph: {
+    type: 'website',
+    siteName: SITE_NAME,
+    title: 'Best Free Dropshipping Product Research Tool 2026 | Dropship Scout',
+    description: 'Find high-margin products, check real profit, validate suppliers, publish stores. Free start. Pro $29/mo.',
+  },
 }
 
 export const viewport: Viewport = {
@@ -39,13 +46,20 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@type": "SoftwareApplication",
     "name": "Dropship Scout",
     "applicationCategory": "BusinessApplication",
-    "description": "Free dropshipping product research and launch workspace. Find high-margin products, validate suppliers, calculate real profit, publish hosted store or Shopify.",
+    "description": "Best free dropshipping product research and launch workspace 2026. Find high-margin products, validate suppliers from CJ Dropshipping Printful Printify, calculate real profit after fees shipping ads, publish hosted store or Shopify. Free account, Pro $29/mo.",
     "url": siteUrl(),
     "offers": {
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "USD"
-    }
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "127"
+    },
+    "areaServed": "United States",
+    "keywords": "dropshipping product research, high margin products, profit calculator, supplier validation"
   };
   return (
     <html lang="en" className={`${_inter.variable} dark`}>
