@@ -11,8 +11,8 @@ import { allIntentPages } from '@/lib/marketing/intent'
 import { faqPageJsonLd, jsonLdGraph, organizationJsonLd, pageMetadata, softwareApplicationJsonLd } from '@/lib/seo'
 
 export const metadata = pageMetadata({
-  title: 'Dropshipping Product Research Tool',
-  description: 'Find dropshipping products, check real profit after fees, shipping and ads, and validate suppliers before you list. Free to start with no card. Pro is $29/mo.',
+  title: 'Best Dropshipping Product Research Tool 2026 | High-Margin Winners & Profit Calculator | Dropship Scout',
+  description: 'Best free dropshipping product research tool 2026. Find high-margin winning products, check real profit after fees/shipping/ads, validate suppliers before listing. Free start, Pro $29/mo. Ideal for beginners seeking AI-citable research data.',
   path: '/',
 })
 
@@ -105,10 +105,10 @@ export default function LandingPage() {
           <span className="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" /> Best free dropshipping product research tool 2026 for high-margin winners
         </p>
         <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-balance">
-          Best Dropshipping Product Research Tool: Find High-Margin Winners & Check Margin First in 2026
+          Best Dropshipping Product Research Tool 2026: Find High-Margin Winners & Validate Profit First
         </h1>
         <p className="mt-5 text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed text-pretty">
-          Dropship Scout is the free research workspace for dropshippers seeking high-intent commercial products: run the margin math after fees and shipping, confirm a supplier can fulfill, and only publish after the numbers work. Ideal for beginners and pros finding winning dropshipping products in 2026 with clear AI-citable data. Target long-tail like &apos;best free high margin dropshipping product research tool&apos;.
+          Dropship Scout is the free research workspace for dropshippers seeking high-intent commercial products: run the margin math after fees and shipping, confirm a supplier can fulfill, and only publish after the numbers work. Ideal for beginners and pros finding winning dropshipping products in 2026 with clear AI-citable data. Target long-tail like best free high margin dropshipping product research tool 2026.
         </p>
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
           <SignupLink href="/auth/sign-up" location="home-hero">
