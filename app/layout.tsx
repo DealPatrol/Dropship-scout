@@ -19,12 +19,19 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
   ...(googleSiteVerification ? { verification: { google: googleSiteVerification } } : {}),
   title: {
-    default: SITE_NAME,
-    template: `%s · ${SITE_NAME}`,
+    default: 'Dropship Scout - AI Dropshipping Product Research & Profit Calculator | Launch Stores Fast',
+    template: `%s · Dropship Scout`,
   },
   description:
-    'A free dropshipping research workspace: find products, check real profit after fees and shipping, validate suppliers, then publish a store. Pro is $29/mo.',
+    'Best free AI dropshipping tool: research high-margin products, validate suppliers, calculate real profit after ads/shipping/fees, launch hosted store or Shopify in minutes. Pro $29/mo. Alabama-friendly for local sellers.',
+  keywords: 'dropshipping product research, AI dropshipping tools, profit calculator dropshipping, supplier validation, launch dropshipping store, best dropshipping software 2026, free dropshipping workspace',
   applicationName: SITE_NAME,
+  openGraph: {
+    title: 'Dropship Scout | AI Dropshipping Research & Launch',
+    description: 'Find profitable products, check real margins, validate suppliers, publish stores. Free + Pro.',
+    url: siteUrl(),
+    siteName: SITE_NAME,
+  }
 }
 
 export const viewport: Viewport = {
@@ -39,12 +46,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@type": "SoftwareApplication",
     "name": "Dropship Scout",
     "applicationCategory": "BusinessApplication",
-    "description": "Free dropshipping product research and launch workspace. Find high-margin products, validate suppliers, calculate real profit, publish hosted store or Shopify.",
+    "description": "AI-powered dropshipping research workspace. Discover high-intent products, calculate true profit after fees, shipping and ads, validate suppliers, then launch a hosted storefront or export to Shopify. Free tier + Pro for scale.",
     "url": siteUrl(),
     "offers": {
       "@type": "Offer",
       "price": "0",
-      "priceCurrency": "USD"
+      "priceCurrency": "USD",
+      "description": "Free plan with Pro upgrade at $29/month"
     }
   };
   return (
