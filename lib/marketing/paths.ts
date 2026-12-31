@@ -21,6 +21,7 @@ export function marketingPaths(now = new Date()): MarketingPath[] {
     { path: '/tools/brand-wholesale-finder', priority: 0.85, changeFrequency: 'weekly' },
     { path: '/tools/black-friday-discount-calculator', priority: 0.85, changeFrequency: 'weekly' },
     { path: '/tools/weekend-cash-desk', priority: 0.9, changeFrequency: 'weekly' },
+    { path: '/tools/product-link-checker', priority: 0.85, changeFrequency: 'weekly' },
     { path: '/launch-preview', priority: 0.8, changeFrequency: 'weekly' },
     { path: '/faq', priority: 0.5, changeFrequency: 'monthly' },
     { path: '/guides', priority: 0.6, changeFrequency: 'monthly' },
