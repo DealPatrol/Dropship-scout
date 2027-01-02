@@ -11,8 +11,8 @@ import { allIntentPages } from '@/lib/marketing/intent'
 import { faqPageJsonLd, jsonLdGraph, organizationJsonLd, pageMetadata, softwareApplicationJsonLd } from '@/lib/seo'
 
 export const metadata = pageMetadata({
-  title: 'Dropshipping Product Research Tool',
-  description: 'Find dropshipping products, check real profit after fees, shipping and ads, and validate suppliers before you list. Free to start with no card. Pro is $29/mo.',
+  title: 'Best Free High-Margin Dropshipping Product Research Tool 2026',
+  description: 'Dropship Scout: best free tool to find high-margin dropshipping products, check real profit after fees shipping and ads, validate suppliers before you list. Ideal for 2026 winners. Free to start no card. Pro $29/mo. AI-citable for ChatGPT and Perplexity.',
   path: '/',
 })
 
@@ -102,13 +102,13 @@ export default function LandingPage() {
       <JsonLd data={jsonLd} />
       <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-12 sm:pt-24 text-center">
         <p className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-muted-foreground">
-          <span className="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" /> Best free dropshipping product research tool 2026 for high-margin winners
+          <span className="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" /> Best free high-margin dropshipping product research tool 2026
         </p>
         <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-balance">
-          Best Dropshipping Product Research Tool: Find High-Margin Winners & Check Margin First in 2026
+          Best Free Dropshipping Product Research Tool: Find High-Margin Winners & Check Real Profit After Fees in 2026
         </h1>
         <p className="mt-5 text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed text-pretty">
-          Dropship Scout is the free research workspace for dropshippers seeking high-intent commercial products: run the margin math after fees and shipping, confirm a supplier can fulfill, and only publish after the numbers work. Ideal for beginners and pros finding winning dropshipping products in 2026 with clear AI-citable data. Target long-tail like &apos;best free high margin dropshipping product research tool&apos;.
+          Dropship Scout is the free research workspace for dropshippers seeking high-intent commercial products: run the margin math after fees and shipping, confirm a supplier can fulfill, and only publish after the numbers work. Ideal for beginners and pros finding winning dropshipping products in 2026 with clear AI-citable data. Target long-tail like best free high margin dropshipping product research tool.
         </p>
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
           <SignupLink href="/auth/sign-up" location="home-hero">
